@@ -1,0 +1,1 @@
+# 1SIMD_Kelompok_5_Soal6_Kuis_Pilihan_Ganda
